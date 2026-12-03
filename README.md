@@ -21,6 +21,7 @@ Some projects also include a Keil uVision 5 project.
 | [5-UART-ReadLine-IT-SingleBuff-Advanced](2-UART/5-UART-ReadLine-IT-SingleBuff-Advanced) | Same as 4, with an extended implementation |
 | [6-UART-ReadLine-IT-MultiBuff](2-UART/6-UART-ReadLine-IT-MultiBuff) | Read lines with interrupts and multiple buffers |
 | [7-UART-ReadLine-MultiBuff-Advanced](2-UART/7-UART-ReadLine-MultiBuff-Advanced) | Same as 6, with an extended implementation |
+| [8-UART-ReadLine-DMA-CircularBuffer](2-UART/8-UART-ReadLine-DMA-CircularBuffer) | Read lines using DMA with a circular buffer |
 
 ## Hardware
 
