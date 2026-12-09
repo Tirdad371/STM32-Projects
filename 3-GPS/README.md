@@ -104,13 +104,6 @@ Don't panic if nothing useful shows up at first. This is normal:
 
 The first fix (cold start) can take several minutes, and **it needs a view of the sky**. Indoors, far from the window, mine found almost nothing. On the windowsill or outside it worked. Keep the antenna away from the laptop and USB cables too. They make noise right on the GPS frequency.
 
-## Things I learned along the way
-
-- **Don't single-step through a live UART stream.** When the CPU is halted in the debugger, the DMA keeps writing into the buffer, so after pressing F10 a couple of times everything looks like nonsense. It isn't the code. Let the program run and watch a global variable with *Periodic Window Update* in Keil instead.
-- **`0 * anything = 0`.** My first number conversion used `*` instead of `+` (`z = z*10 * digit`) and the LCD showed `00:00:00` forever.
-- **`strchr` returns a pointer *to* the character it finds.** If you search again from that same pointer, you find the same comma again. You have to step past it with `str++` first.
-- **My "NEO-6M" is not an original u-blox.** It sends `$GN...` and `$BDGSV` sentences (a real NEO-6M is GPS only) and reports `MA=CASIC` in a `$GPTXT` line. So it's a compatible clone chip. NMEA parsing works exactly the same, but u-blox UBX configuration commands probably won't. These chips use `$PCAS` commands instead.
-
 ## References
 
 - u-blox NEO-6 Data Sheet (GPS.G6-HW-09005)
