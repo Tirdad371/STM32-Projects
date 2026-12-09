@@ -9,6 +9,7 @@ Some projects also include a Keil uVision 5 project.
 |---|---|
 | [1-ALCD](1-ALCD) | 16x2 character LCD driver (4-bit mode, HD44780) |
 | [2-UART](2-UART) | UART communication examples (see below) |
+| [3-GPS](3-GPS) | GPS clock: reads time and date from a NEO-6M GPS module over UART with DMA and shows them on a 16x2 LCD |
 
 ### 2-UART
 
@@ -26,8 +27,9 @@ Some projects also include a Keil uVision 5 project.
 ## Hardware
 
 - STM32F407G-DISC1 board, programmed over the on-board ST-Link
-- 16x2 HD44780-compatible LCD (for 1-ALCD)
+- 16x2 HD44780-compatible LCD (for 1-ALCD and 3-GPS)
 - USB-to-serial adapter or terminal program (for the UART projects)
+- NEO-6M GPS module (for 3-GPS)
 
 ## How to open a project
 
